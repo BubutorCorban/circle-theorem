@@ -1,7 +1,7 @@
 # Circle Theorem Explorer
 
 An interactive mathematics learning tool designed to help secondary school students understand, explore, and apply all 10 circle theorems through dynamic diagrams, step-by-step proofs, and challenging examination-style questions.
-
+ 
 ## Overview
 
 The **Circle Theorem Explorer** makes learning circle geometry more visual, interactive, and engaging. Students can manipulate points on a circle, observe how angles and geometric relationships change, explore formal mathematical proofs, and test their understanding through a comprehensive question bank.
